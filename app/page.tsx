@@ -5,6 +5,7 @@ import About from "@/components/About";
 import Experience from "@/components/Experience";
 import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
+import LearningStyle from "@/components/LearningStyle";
 import Admission from "@/components/Admission";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -59,6 +60,7 @@ export default function Home() {
         </div>
       </section>
 
+      <LearningStyle />
       <Programs />
       <About />
       <Experience/>

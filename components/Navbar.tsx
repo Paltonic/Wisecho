@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 
 const navLinks = [
+  { href: "#learning-style", label: "Diagnostic" },
   { href: "#programs", label: "Programs" },
   { href: "#about", label: "About" },
   { href: "#method", label: "Method" },
